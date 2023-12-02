@@ -24,7 +24,6 @@ ui-debug.log
 /coverage
 
 # Editor directories and files
-.env.production
 .idea
 *.suo
 *.ntvs*
@@ -38,3 +37,4 @@ ui-debug.log
 firebase-debug.log
 .nyc_output
 coverage/
+config.bat
